@@ -6,15 +6,6 @@ ingredients and to quantity terms. New terms can be added by modifying the
 schema. New ingredients are added automatically whenever they are used for
 the first time.
 
-Following is an ASCII art attempt to illustrate the DB relationships:
+Following is an image of ASCII art in an attempt to illustrate the DB relationships:
 
-node.nid +--------------+     +------------------+     +-------------+     +--------------+
-     ^   | recipe       |     | _node_ingredient |     | _ingredient |     | _unit        |
-     |   +--------------+     +------------------+     +-------------+     +--------------+
-     +---| nid          |<--  | id               |   +-| id          |  +--| id           |
-         | source       |  +--| nid              |   | | name        |  |  | name         |
-         | yield        |     | unit_id          |<-+| | link        |  |  | abbreviation |
-         | instructions |     | quantity         |  || +-------------+  |  | metric       |
-         | notes        |     | ingredient_id    |<-|+                  |  | type         |
-         | preptime     |     +------------------+  +-------------------+  +--------------+
-         +--------------+
+![image](https://user-images.githubusercontent.com/124289165/224120697-9c370baa-483b-4a45-b9ee-7812b85056db.png)
